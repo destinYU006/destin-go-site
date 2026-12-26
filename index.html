@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destin Go — Computational Simulation Software for Cardiovascular Devices</title>
+<meta name="description" content="Destin Go builds computational simulation software for cardiovascular device engineering, starting with blood-pump hemolysis evaluation.">
+<style>
+:root{--ink:#0b1220;--muted:#5b6b82;--accent:#0e7c86;--accent2:#12a5b4;--bg:#f7fafc;--card:#fff;--line:#e2eaf2}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.02em}
+.logo span{color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none;margin-left:26px;font-size:15px}
+.hero{padding:72px 0 56px;text-align:center}
+.badge{display:inline-block;background:#e6f5f7;color:var(--accent);font-size:13px;font-weight:600;padding:5px 14px;border-radius:999px;margin-bottom:22px}
+h1{font-size:clamp(32px,5.4vw,54px);line-height:1.14;letter-spacing:-.025em;font-weight:800;max-width:820px;margin:0 auto 20px}
+h1 em{font-style:normal;color:var(--accent)}
+.sub{font-size:19px;color:var(--muted);max-width:680px;margin:0 auto 34px}
+.cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:14px 30px;border-radius:10px;font-size:16px}
+.cta-note{display:block;margin-top:14px;color:var(--muted);font-size:14px}
+section{padding:52px 0}
+h2{font-size:30px;letter-spacing:-.02em;margin-bottom:14px}
+.lead{color:var(--muted);font-size:17px;max-width:720px;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.flow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:15px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 18px;font-weight:600}
+.arrow{color:var(--accent);font-weight:700}
+.evidence li{margin:0 0 10px 20px;color:var(--muted);font-size:16px}
+.evidence a{color:var(--accent);text-decoration:none}
+.model{background:linear-gradient(135deg,#0b3b42,#0e7c86);color:#fff;border-radius:18px;padding:44px;text-align:center}
+.model h2{color:#fff}
+.model p{color:#cfeef2;max-width:640px;margin:0 auto 26px;font-size:17px}
+.model .cta{background:#fff;color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+footer a{color:var(--muted);text-decoration:none;margin-left:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">Destin<span>Go</span></div>
+  <nav><a href="#product">Product</a><a href="#evidence">Evidence</a><a href="#model">Business model</a><a href="mailto:hello@destin-go.com">Contact</a></nav>
+</header>
+<div class="hero">
+  <div class="badge">Early access opening soon</div>
+  <h1>Computational simulation software for <em>cardiovascular device</em> engineering</h1>
+  <p class="sub">Destin Go builds software that helps device R&amp;D teams evaluate blood-pump hemolysis in simulation — before expensive bench testing — starting with catheter pumps and ventricular assist devices.</p>
+  <a class="cta" href="mailto:hello@destin-go.com?subject=Early%20access%20request">Request early access</a>
+  <span class="cta-note">Built for cardiovascular device R&amp;D teams</span>
+</div>
+<section id="problem">
+  <h2>The problem</h2>
+  <p class="lead">Hemolysis is a make-or-break safety metric for blood pumps, yet it is usually measured late, on physical prototypes and blood-loop bench tests. Each design iteration is slow and expensive, so teams test fewer ideas than they should.</p>
+</section>
+<section id="product">
+  <h2>The product</h2>
+  <p class="lead">A simulation workflow that turns a pump geometry into comparable hemolysis metrics — so design variants can be ranked in software, and only the strongest candidates go to the bench.</p>
+  <div class="flow" style="margin-bottom:30px">
+    <span class="step">Pump geometry</span><span class="arrow">→</span>
+    <span class="step">CFD model</span><span class="arrow">→</span>
+    <span class="step">Hemolysis metrics</span><span class="arrow">→</span>
+    <span class="step">Design comparison</span>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>CFD-based evaluation</h3><p>Hydraulic design and flow-field simulation for catheter pumps and VADs, with shear-stress exposure quantified across the operating range.</p></div>
+    <div class="card"><h3>Hemolysis metrics</h3><p>Standard-aligned hemolysis indices computed from simulation results, following the methods behind ASTM F1841 / F1830 practice.</p></div>
+    <div class="card"><h3>Uncertainty quantification</h3><p>VVUQ workflows that show how much trust to place in a ranking — sensitivity, identifiability and dispersion analysis built in.</p></div>
+  </div>
+</section>
+<section id="evidence">
+  <h2>Built on published research</h2>
+  <p class="lead">The software productizes methods from peer-reviewed work and open-source tools in blood-pump CFD and uncertainty quantification.</p>
+  <ul class="evidence">
+    <li>Open-source research software on <a href="https://github.com/destinYU006">GitHub</a>, with archived releases on Zenodo</li>
+    <li>Journal publications in cardiovascular engineering — see the <a href="https://dengtao.destin-go.com">research profile</a></li>
+    <li>Participating member, ASTM F04.30 cardiovascular standards subcommittee (blood-pump hemolysis)</li>
+  </ul>
+</section>
+<section id="model">
+  <div class="model">
+    <h2>Subscription software for device R&amp;D teams</h2>
+    <p>Destin Go is a product company: simulation software delivered by subscription to cardiovascular device engineering teams, with early access opening to design partners first.</p>
+    <a class="cta" href="mailto:hello@destin-go.com?subject=Early%20access%20request">Join the early-access list</a>
+  </div>
+</section>
+<footer>
+  <div>© 2026 Destin Go · Shanghai, China</div>
+  <div><a href="mailto:hello@destin-go.com">hello@destin-go.com</a><a href="https://dengtao.destin-go.com">Research</a><a href="https://github.com/destinYU006">GitHub</a></div>
+</footer>
+</div>
+</body>
+</html>
