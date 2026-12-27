@@ -45,7 +45,7 @@ footer a{color:var(--muted);text-decoration:none;margin-left:20px}
 <div class="wrap">
 <header>
   <div class="logo">Destin<span>Go</span></div>
-  <nav><a href="#product">Product</a><a href="#evidence">Evidence</a><a href="#model">Business model</a><a href="mailto:hello@destin-go.com">Contact</a></nav>
+  <nav><a href="#product">Product</a><a href="#evidence">Evidence</a><a href="#whitepaper">White paper</a><a href="about.html">About</a><a href="https://lab.destin-go.com">Lab</a><a href="https://blog.destin-go.com">Blog</a><a href="https://tools.destin-go.com">Tools</a><a href="mailto:hello@destin-go.com">Contact</a></nav>
 </header>
 <div class="hero">
   <div class="badge">Early access opening soon</div>
@@ -82,6 +82,19 @@ footer a{color:var(--muted);text-decoration:none;margin-left:20px}
     <li>Participating member, ASTM F04.30 cardiovascular standards subcommittee (blood-pump hemolysis)</li>
   </ul>
 </section>
+<section id="whitepaper">
+  <h2>Free white paper: Medical-Device CFD / VVUQ Checklist</h2>
+  <p class="lead">A method-level checklist for credible cardiovascular CFD — decision definition, verification, validation, uncertainty quantification and a design-ranking decision gate. No company data, no fabricated cases: just the gates we think every simulation should pass before it ranks a design.</p>
+  <p style="margin-bottom:22px"><a class="cta" href="medical-device-cfd-vvuq-checklist.pdf">Download the checklist (PDF)</a></p>
+  <div class="card" style="max-width:640px">
+    <h3>Join the early-access list</h3>
+    <p style="margin-bottom:16px">Leave your email to hear about early access and new tools. This opens your mail app addressed to hello@destin-go.com — no account needed.</p>
+    <form onsubmit="window.location.href='mailto:hello@destin-go.com?subject='+encodeURIComponent('Early access + white paper')+'&body='+encodeURIComponent('Please add me to the Destin Go early-access list: '+document.getElementById('lead-email').value);return false;">
+      <input id="lead-email" type="email" required placeholder="you@company.com" style="padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:15px;width:min(320px,100%);margin-right:10px">
+      <button type="submit" style="background:var(--accent);color:#fff;border:0;font-weight:600;padding:13px 24px;border-radius:10px;font-size:15px;cursor:pointer">Join via email</button>
+    </form>
+  </div>
+</section>
 <section id="model">
   <div class="model">
     <h2>Subscription software for device R&amp;D teams</h2>
@@ -91,7 +104,7 @@ footer a{color:var(--muted);text-decoration:none;margin-left:20px}
 </section>
 <footer>
   <div>© 2026 Destin Go · Shanghai, China</div>
-  <div><a href="mailto:hello@destin-go.com">hello@destin-go.com</a><a href="https://dengtao.destin-go.com">Research</a><a href="https://github.com/destinYU006">GitHub</a></div>
+  <div><a href="about.html">About</a><a href="https://lab.destin-go.com">Lab</a><a href="https://blog.destin-go.com">Blog</a><a href="https://tools.destin-go.com">Tools</a><a href="https://dengtao.destin-go.com">Research</a><a href="https://github.com/destinYU006">GitHub</a><a href="mailto:hello@destin-go.com">hello@destin-go.com</a></div>
 </footer>
 </div>
 </body>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Destin Go</title>
+<meta name="description" content="About Destin Go and its founder Dengtao Yu: computational cardiovascular engineering, blood-pump hemolysis simulation, open research software.">
+<style>
+:root{--ink:#0b1220;--muted:#5b6b82;--accent:#0e7c86;--bg:#f7fafc;--card:#fff;--line:#e2eaf2}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{padding:22px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.logo span{color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none;margin-left:26px;font-size:15px}
+.hero{padding:64px 0 36px}
+.badge{display:inline-block;background:#e6f5f7;color:var(--accent);font-size:13px;font-weight:600;padding:5px 14px;border-radius:999px;margin-bottom:22px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.15;letter-spacing:-.025em;font-weight:800;max-width:820px;margin-bottom:18px}
+h1 em{font-style:normal;color:var(--accent)}
+.sub{font-size:18px;color:var(--muted);max-width:720px}
+section{padding:36px 0}
+h2{font-size:28px;letter-spacing:-.02em;margin-bottom:14px}
+p.lead{color:var(--muted);font-size:17px;max-width:760px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.card h3{font-size:17px;line-height:1.45;margin-bottom:10px}
+.card a{color:var(--accent);text-decoration:none;font-weight:600;font-size:14px;word-break:break-all}
+ul.plain{margin:0 0 18px 20px;color:var(--muted);font-size:16px;max-width:760px}
+ul.plain li{margin-bottom:10px}
+ul.plain a{color:var(--accent);text-decoration:none}
+.cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:14px 30px;border-radius:10px;font-size:16px}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-top:36px}
+footer a{color:var(--muted);text-decoration:none;margin-left:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="https://destin-go.com">Destin<span>Go</span></a>
+  <nav><a href="https://destin-go.com/#product">Product</a><a href="https://destin-go.com/#evidence">Evidence</a><a href="about.html">About</a><a href="https://lab.destin-go.com">Lab</a><a href="https://blog.destin-go.com">Blog</a><a href="https://tools.destin-go.com">Tools</a><a href="mailto:hello@destin-go.com">Contact</a></nav>
+</header>
+<div class="hero">
+  <div class="badge">About Destin Go</div>
+  <h1>Founder-led simulation software for <em>cardiovascular devices</em></h1>
+  <p class="sub">Destin Go is a founder-led software venture based in Shanghai, China, building computational simulation tools for cardiovascular device engineering — starting with blood-pump hemolysis evaluation for catheter pumps and ventricular assist devices.</p>
+</div>
+<section>
+  <h2>The founder</h2>
+  <p class="lead">Dengtao Yu is a computational engineer working on the hydraulic design and CFD evaluation of catheter pumps and ventricular assist devices, with a focus on hemolysis prediction and verification, validation and uncertainty quantification (VVUQ) for medical-device simulation.</p>
+  <ul class="plain">
+    <li>Journal publications in cardiovascular and fluid engineering — full list on the <a href="https://dengtao.destin-go.com">academic homepage</a> (independent author, no institutional affiliation claimed)</li>
+    <li>Participating member of ASTM F04.30, the cardiovascular standards subcommittee covering blood-pump hemolysis methods (individual membership)</li>
+    <li>Open research software archived on Zenodo with citable DOIs, source on <a href="https://github.com/destinYU006">GitHub</a></li>
+    <li>ORCID: <a href="https://orcid.org/0009-0000-6647-8371">0009-0000-6647-8371</a></li>
+  </ul>
+</section>
+<section>
+  <h2>Open research software</h2>
+  <p class="lead">The methods behind the product are published openly first, so device teams can inspect, reproduce and cite them. See the <a href="https://lab.destin-go.com" style="color:var(--accent);text-decoration:none">Destin Go Lab</a> for the full list.</p>
+  <div class="grid">
+    <div class="card"><h3>Uncertainty Quantification and ASME V&amp;V 40 Credibility Assessment for FDA Blood Pump Hemolysis CFD</h3><a href="https://doi.org/10.5281/zenodo.25588275">doi:10.5281/zenodo.25588275 ↗</a></div>
+    <div class="card"><h3>Identifiability Audit of FDA RST26CV02.01 Hemolysis Benchmarks</h3><a href="https://doi.org/10.5281/zenodo.25588308">doi:10.5281/zenodo.25588308 ↗</a></div>
+    <div class="card"><h3>Ranking Audit of Interlaboratory CFD Worst-Case Hemolysis in the FDA Benchmark Centrifugal Blood Pump</h3><a href="https://doi.org/10.5281/zenodo.25588314">doi:10.5281/zenodo.25588314 ↗</a></div>
+    <div class="card"><h3>Metric-Specific Effects of Parent-Artery Normalization in Intracranial Aneurysm CFD</h3><a href="https://doi.org/10.5281/zenodo.25588326">doi:10.5281/zenodo.25588326 ↗</a></div>
+  </div>
+</section>
+<section>
+  <h2>How we work</h2>
+  <p class="lead">Method-level transparency: standard-aligned metrics, quantified uncertainty, and rankings that state how much trust they deserve. Destin Go is independent — nothing on this site implies endorsement by any employer, ASTM International, or the FDA. Standards participation is in an individual capacity, and no undisclosed company data is used in the published research.</p>
+  <a class="cta" href="mailto:hello@destin-go.com?subject=Early%20access%20request">Request early access</a>
+</section>
+<footer>
+  <div>© 2026 Destin Go · Shanghai, China</div>
+  <div><a href="https://destin-go.com">Home</a><a href="https://lab.destin-go.com">Lab</a><a href="https://blog.destin-go.com">Blog</a><a href="https://tools.destin-go.com">Tools</a><a href="https://dengtao.destin-go.com">Research</a><a href="mailto:hello@destin-go.com">hello@destin-go.com</a></div>
+</footer>
+</div>
+</body>
+</html>
